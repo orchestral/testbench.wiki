@@ -1,5 +1,3 @@
-## Getting Started
-
 Before going through the rest of this documentation, please take some time to read the [Package Development](https://laravel.com/docs/master/packages) section of Laravel's own documentation, if you haven't done so yet.
 
 ## Installation
